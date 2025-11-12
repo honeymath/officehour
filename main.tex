@@ -1,0 +1,34 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath, amssymb, amsthm}
+
+\begin{document}
+
+\subsection{Notes}
+
+What it means of adding element in the group in group algebra.
+
+For a group $G$, and a field $k$, the group algebra $k[G]$ is defined as follows:
+\[
+k[G] = \left\{ \sum_{g \in G} a_g g \mid a_g \in k, \text{ and only finitely many } a_g \neq 0 \right\}.
+\]
+
+One can understand the element in the group algebra as a distribution over the group. The addition in the group algebra is defined by adding two distributions, and an element $g \in G$ is treated as a delta distribution concentrated at $g$ with coefficient $1$. 
+
+For example, for a subgroup $H \subseteq G$, we have an average distribution over $H$ defined as
+\[
+e_H := \frac{1}{|H|} \sum_{h \in H} h.
+\]
+This is a distribution where, for any function $f \colon G \to k$, the integral of $f$ against this distribution gives the average value of $f$ over the group $H$. Here the existence of $1/|H| \in k$ requires that the characteristic of $k$ does not divide $|H|$.
+
+One way to define the Hecke algebra is as
+\[
+\mathcal{H}(G,H) := e_H\, k[G]\, e_H,
+\]
+which is the subalgebra of $k[G]$ obtained by sandwiching with the average distribution over $H$.
+
+Another fundamental way to define the Hecke algebra is as the set of double $H$-invariant distributions:
+\[
+\mathcal{H}(G;H) = \{ \omega \in k[G] \mid h_1 \omega h_2 = \omega,\ \forall h_1, h_2 \in H \}.
+\]
+
+\end{document}
